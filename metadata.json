@@ -1,0 +1,11 @@
+{
+  "name": "MedPortal",
+  "description": "HIPAA-compliant hospital patient portal for secure medical records, appointment scheduling, real-time clinical notifications, and integrated telehealth video consultations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
